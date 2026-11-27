@@ -53,12 +53,6 @@ function countLines(text) {
 }
 
 /**
- * The edit script of the middle slices, as runs [{ kind, count }] in order.
- * a and b hold the interned line ids of the two texts; the slices are
- * a[a0 .. a0+n) and b[b0 .. b0+m), already stripped of their common prefix
- * and suffix, so the first lines differ (or a slice is empty).
- */
-/**
  * The forward half of the greedy search: the furthest point of every
  * diagonal, rows 0..D in one flat array (row d starts at d*(d+1)/2 and holds
  * d+1 entries, diagonal k = 2*j - d at index j). Returns { D, vs }: D the
